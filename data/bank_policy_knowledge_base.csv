@@ -1,0 +1,11 @@
+Policy_ID,Section,Title,Policy_Text
+P001,Eligibility,Minimum Age,Applicants must be at least 21 years old.
+P002,Eligibility,Maximum Age,Applicants should not exceed 60 years at loan sanction.
+P003,Credit,CIBIL Score,A CIBIL score of 750 or above is preferred for automatic approval.
+P004,Income,Minimum Income,Monthly income must be at least 25000.
+P005,Employment,Experience,Salaried applicants should have at least two years of work experience.
+P006,Debt,FOIR,FOIR should not exceed 50 percent.
+P007,Property,Eligible Property,Loans are provided only for approved residential properties.
+P008,Fraud,Fraud Check,Applications flagged for fraud are automatically rejected.
+P009,KYC,Verification,KYC documents must be successfully verified.
+P010,Approval,Final Decision,Applicants satisfying all mandatory policies are eligible for loan approval.

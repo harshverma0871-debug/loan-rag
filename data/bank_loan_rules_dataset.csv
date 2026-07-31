@@ -1,0 +1,21 @@
+Rule_ID,Category,Parameter,Operator,Value,Decision,Reason
+R001,Applicant,Age,>=,21,Pass,Minimum age requirement
+R002,Applicant,Age,<=,60,Pass,Maximum age at loan sanction
+R003,Employment,Employment_Type,IN,"Salaried,Government",Pass,Preferred employment type
+R004,Employment,Work_Experience,>=,2 years,Pass,Minimum work experience
+R005,Income,Monthly_Income,>=,25000,Pass,Minimum income requirement
+R006,Credit,CIBIL_Score,>=,750,Approve,Excellent credit profile
+R007,Credit,CIBIL_Score,Range,700-749,Conditional,Additional verification required
+R008,Credit,CIBIL_Score,<,700,Reject,Low credit score
+R009,Debt,Debt_to_Income_Ratio,<=,40%,Pass,Debt burden acceptable
+R010,Loan,Loan_to_Value,<=,80%,Pass,LTV within bank policy
+R011,Property,Property_Type,IN,"Residential,Apartment,Independent House",Pass,Eligible property
+R012,Documents,KYC_Status,=,Verified,Pass,KYC completed
+R013,Documents,Income_Proof,=,Available,Pass,Income proof mandatory
+R014,Employment,Employment_Status,=,Unemployed,Reject,Applicant has no stable income
+R015,Fraud,Fraud_Flag,=,Yes,Reject,Fraud detected
+R016,Repayment,Previous_Default,=,Yes,Reject,Previous loan default
+R017,Loan,Requested_Loan_Amount,<=,5000000,Pass,Within maximum loan limit
+R018,Income,FOIR,<=,50%,Pass,Fixed obligation to income ratio acceptable
+R019,Risk,High_Risk_Area,=,Yes,Conditional,Manual verification required
+R020,Final,All_Critical_Rules,=,Pass,Approve,Loan approved

@@ -1,0 +1,4 @@
+Policy_ID,Section,Title,Policy_Text
+11,KYC,Identity Proof,Identity proof document is mandatory for all loan applications.
+12,Income Verification,Income Certificate,Applicants must upload an income certificate for loans above 500000.
+13,Credit,CIBIL Score,A CIBIL score of 800 or above is preferred for automatic approval.

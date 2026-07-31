@@ -1,0 +1,4 @@
+phone,age,income,home_ownership,employment_length,loan_intent,loan_amount,default_history,credit_history,identity_proof,pan_card,income_certificate,prediction
+1234567890,19,1200000,OWN,5.0,PERSONAL,500000.0,N,10.0,Screenshot 2026-07-28 154248.png,Screenshot 2026-07-29 110112.png,Screenshot 2026-07-29 112545.png,Approved
+1234567890,19,1200000,OWN,5.0,PERSONAL,500000.0,N,10.0,Screenshot 2026-07-28 154248.png,Screenshot 2026-07-29 110112.png,Screenshot 2026-07-29 112545.png,Approved
+1111111111,20,120000,RENT,0.0,PERSONAL,500000.0,Y,15.0,Screenshot 2026-07-28 154248.png,Screenshot 2026-07-29 110112.png,Screenshot 2026-07-29 112545.png,Rejected

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Loan Approval Assistant</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <style>
+
+        body{
+            background:#f5f7fa;
+            min-height:100vh;
+        }
+
+        .hero-card{
+            border:none;
+            border-radius:20px;
+            padding:40px;
+            background:white;
+        }
+
+        .main-title{
+            color:#2c3e50;
+            font-weight:700;
+            font-size:48px;
+        }
+
+        .subtitle{
+            color:#6c757d;
+            margin-bottom:20px;
+        }
+
+        .btn-loan{
+            background:#34495e;
+            color:white;
+            border:none;
+        }
+
+        .btn-loan:hover{
+            background:#2c3e50;
+            color:white;
+        }
+
+        .btn-chat{
+            background:#5d6d7e;
+            color:white;
+            border:none;
+        }
+
+        .btn-chat:hover{
+            background:#4a5a6a;
+            color:white;
+        }
+
+        .btn-admin{
+            background:#7f8c8d;
+            color:white;
+            border:none;
+        }
+
+        .btn-admin:hover{
+            background:#6c7a7b;
+            color:white;
+        }
+
+        .hero-image{
+            max-width:100%;
+            height:auto;
+        }
+
+        .feature-box{
+            text-align:center;
+            padding:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-light bg-white shadow-sm">
+    <div class="container">
+
+        <span class="navbar-brand fw-bold text-secondary">
+            AI Loan Approval Assistant
+        </span>
+
+    </div>
+</nav>
+
+<div class="container mt-5">
+
+    <div class="card hero-card shadow-sm">
+
+        <div class="card-body">
+
+            <div class="row align-items-center">
+
+                <!-- LEFT SIDE -->
+
+                <div class="col-md-6">
+
+                    <h1 class="main-title">
+                        AI Loan Approval Assistant
+                    </h1>
+
+                    <h5 class="subtitle">
+                        Continual Knowledge Updating using RAG
+                    </h5>
+
+                    <p class="lead text-muted">
+                        Intelligent loan approval powered by
+                        Machine Learning and Retrieval-Augmented
+                        Generation (RAG).
+                    </p>
+
+                    <p class="text-muted">
+                        Analyze loan applications, verify KYC
+                        documents, retrieve the latest banking
+                        policies, and provide AI-assisted
+                        decision explanations.
+                    </p>
+
+                    <div class="mt-4">
+
+                        <a href="/user"
+                           class="btn btn-loan btn-lg me-2">
+                            Apply for Loan
+                        </a>
+
+                        <a href="/chatbot"
+                           class="btn btn-chat btn-lg me-2">
+                            Loan Chatbot
+                        </a>
+
+                        <a href="/admin/login"
+                           class="btn btn-admin btn-lg">
+                            Admin Portal
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT SIDE -->
+
+                <div class="col-md-6 text-center">
+
+                    <img
+                        src="{{ url_for('static', filename='images/loan_illustration.png') }}"
+                        class="hero-image"
+                        alt="AI Loan Assistant">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FEATURES -->
+
+    <div class="row mt-5">
+
+        <div class="col-md-4">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body feature-box">
+
+                    <h4>Loan Prediction</h4>
+
+                    <p class="text-muted">
+                        ML-powered loan approval and
+                        rejection prediction.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body feature-box">
+
+                    <h4>RAG Chatbot</h4>
+
+                    <p class="text-muted">
+                        Ask questions using the latest
+                        banking policies.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body feature-box">
+
+                    <h4>Policy Updates</h4>
+
+                    <p class="text-muted">
+                        Admins can continuously update
+                        the knowledge base.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
